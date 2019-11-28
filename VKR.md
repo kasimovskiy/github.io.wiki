@@ -22,3 +22,6 @@ A4 Сопоставление вариантов использования ал
 криптозащиты обосновано выбрать параметры алгоритма.
 # Формальное определение темы курсового проекта
 Анализ эффективности криптографических систем
+# Разработка диаграмм IDEF0 в RAMUS
+![none](https://github.com/kasimovskiy/github.io/blob/master/K1.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/K2.png)
