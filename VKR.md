@@ -28,3 +28,8 @@ A4 Сопоставление вариантов использования ал
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K3.png)
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K4.png)
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K5.png)
+
+# Определение основных средств автоматизации
+## Определение конфигурации технических средств: рабочая станция.
+## Определение конфигурации программных средств: одноуровневая.
+## Определение допустимых видов хранилищ и их размещения: БД, файл формата docx.
