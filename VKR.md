@@ -43,8 +43,8 @@ A4 Сопоставление вариантов использования ал
 
 #  Подготовка диаграмм UML курсового проекта
 ## Идентификация всех потоков
-![none](https://github.com/kasimovskiy/github.io/blob/master/1.png)
-## Идентификация всех ролей
 ![none](https://github.com/kasimovskiy/github.io/blob/master/2.png)
-## Идентификация всех модулей
+## Идентификация всех ролей
 ![none](https://github.com/kasimovskiy/github.io/blob/master/3.png)
+## Идентификация всех модулей
+![none](https://github.com/kasimovskiy/github.io/blob/master/1.png)
