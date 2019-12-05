@@ -24,5 +24,7 @@ A4 Сопоставление вариантов использования ал
 Анализ эффективности криптографических систем
 # Разработка диаграмм IDEF0 в RAMUS
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K1.png)
-
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K2.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/K3.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/K4.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/K5.png)
