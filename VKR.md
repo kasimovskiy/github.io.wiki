@@ -38,7 +38,7 @@ A4 Сопоставление вариантов использования ал
 
 # Разработка DFD диаграмм в RAMUS
 
-![none](https://github.com/kasimovskiy/github.io/blob/master/K6.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/K7.png)
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K7.png)
 
 #  Подготовка диаграмм UML курсового проекта
