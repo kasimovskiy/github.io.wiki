@@ -40,3 +40,11 @@ A4 Сопоставление вариантов использования ал
 
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K6.png)
 ![none](https://github.com/kasimovskiy/github.io/blob/master/K7.png)
+
+#  Подготовка диаграмм UML курсового проекта
+## Идентификация всех потоков
+![none](https://github.com/kasimovskiy/github.io/blob/master/1.png)
+## Идентификация всех ролей
+![none](https://github.com/kasimovskiy/github.io/blob/master/2.png)
+## Идентификация всех модулей
+![none](https://github.com/kasimovskiy/github.io/blob/master/3.png)
