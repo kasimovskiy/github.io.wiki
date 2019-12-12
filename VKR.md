@@ -27,11 +27,11 @@ A4 Составление отчета
 ## Ветка А0-0
 ![none](https://github.com/kasimovskiy/github.io/blob/master/A00.jpg)
 ## Ветка А0
-![none](https://github.com/kasimovskiy/github.io/blob/master/A0.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A0.jpg)
 ## Ветка А1
-![none](https://github.com/kasimovskiy/github.io/blob/master/A1.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A1.jpg)
 ## Ветка А2
-![none](https://github.com/kasimovskiy/github.io/blob/master/A2.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A2.jpg)
 
 
 # Определение основных средств автоматизации
@@ -44,11 +44,11 @@ A4 Составление отчета
 # Разработка DFD диаграмм в RAMUS
 
 Ветка А13
-![none](https://github.com/kasimovskiy/github.io/blob/master/A13.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A13.jpg)
 Ветка А22
-![none](https://github.com/kasimovskiy/github.io/blob/master/A22.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A22.jpg)
 Ветка А4
-![none](https://github.com/kasimovskiy/github.io/blob/master/A4.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A4.jpg)
 
 #  Подготовка диаграмм UML курсового проекта
 ## Идентификация всех потоков
