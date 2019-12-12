@@ -25,7 +25,7 @@ A4 Составление отчета
 Анализ эффективности криптографических систем
 # Разработка диаграмм IDEF0 в RAMUS
 ## Ветка А0-0
-![none](https://github.com/kasimovskiy/github.io/blob/master/A00.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/A00.jpg)
 ## Ветка А0
 ![none](https://github.com/kasimovskiy/github.io/blob/master/A0.png)
 ## Ветка А1
