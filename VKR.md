@@ -5,15 +5,16 @@
 # Предмет исследования
 Системы криптографической защиты информации на основе дискретного логарифмирования на эллиптических кривых
 # Процессы верхнего уровня
-A0 Анализ эффективности
+A0 Разработка криптосистемы
 
-A1 Определение правил системы
+A1 Определение требований к криптосистеме
 
-A2 Анализ криптографической стойкости алгоритма
+A2 Определение допустимых вариантов
 
-A3 Составление отчета
+A3 Анализ эффективности криптосистемы
 
-A4 Сопоставление вариантов использования алгоритма с желательным уровнем криптостойкости
+A4 Составление отчета
+А5 Выбор подходящего алгоритма
 
 # Формальное определение точки зрения
 Разработчик системы криптозащиты
@@ -23,11 +24,15 @@ A4 Сопоставление вариантов использования ал
 # Формальное определение темы курсового проекта
 Анализ эффективности криптографических систем
 # Разработка диаграмм IDEF0 в RAMUS
-![none](https://github.com/kasimovskiy/github.io/blob/master/K1.png)
-![none](https://github.com/kasimovskiy/github.io/blob/master/K2.png)
-![none](https://github.com/kasimovskiy/github.io/blob/master/K3.png)
-![none](https://github.com/kasimovskiy/github.io/blob/master/K4.png)
-![none](https://github.com/kasimovskiy/github.io/blob/master/K5.png)
+Ветка А0-0
+![none](https://github.com/kasimovskiy/github.io/blob/master/A00.png)
+Ветка А0
+![none](https://github.com/kasimovskiy/github.io/blob/master/A0.png)
+Ветка А1
+![none](https://github.com/kasimovskiy/github.io/blob/master/A1.png)
+Ветка А2
+![none](https://github.com/kasimovskiy/github.io/blob/master/A2.png)
+
 
 # Определение основных средств автоматизации
 Определение конфигурации технических средств: рабочая станция.
@@ -38,8 +43,12 @@ A4 Сопоставление вариантов использования ал
 
 # Разработка DFD диаграмм в RAMUS
 
-![none](https://github.com/kasimovskiy/github.io/blob/master/DFD.png)
-![none](https://github.com/kasimovskiy/github.io/blob/master/K7.png)
+Ветка А13
+![none](https://github.com/kasimovskiy/github.io/blob/master/A13.png)
+Ветка А22
+![none](https://github.com/kasimovskiy/github.io/blob/master/A22.png)
+Ветка А4
+![none](https://github.com/kasimovskiy/github.io/blob/master/A4.png)
 
 #  Подготовка диаграмм UML курсового проекта
 ## Идентификация всех потоков
