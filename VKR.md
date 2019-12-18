@@ -52,15 +52,15 @@ A4 Составление отчета
 
 **ERD-диаграмма потоков**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/UML1.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/UML1.png)
 
 **ERD-диаграмма ролей**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/UML2.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/UML2.png)
 
 **ERD-диаграмма модулей**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/UML3.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/UML3.png)
 
 ## Определение числовых показателей для цели потенциального проекта автоматизации
 
@@ -74,12 +74,12 @@ A4 Составление отчета
 
 **Определение числа и сложности функциональных точек для модулей и хранилищ**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/001.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/001.png)
 
 **Расчет сложности разработки методом FPA/IFPUG.**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/002.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/002.png)
 
 **Расчет трудозатрат на разработку «с нуля» методом COCOMO II.**
 
-![none](https://github.com/kilzone007/kilzone007.github.io/blob/master/003.png)
+![none](https://github.com/kasimovskiy/github.io/blob/master/003.png)
